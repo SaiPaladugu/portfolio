@@ -22,8 +22,9 @@ const experiences = [
     location: "Toronto, ON",
     period: "May 2026 – Present",
     bullets: [
-      "DRI for the ML side launch of Microsoft into Shopify's Autopilot",
-      "Own the cross-channel budget allocation model that distributes merchant spend across Meta, Shop, and Microsoft",
+      "Own Shopify Campaign Autopilot's cross-channel ML budget allocation model dynamically distributing merchant ad spend across Meta, Shop, and Microsoft, unlocking $1M+/month in incremental merchant GMV",
+      "Served as ML DRI launching Microsoft Advertising into Shopify Campaign Autopilot, architecting end-to-end bidding, pacing, and cross-channel optimization pipelines",
+      "Developing in-house ML models to optimize Shop Campaigns bidding, delivery, and ROAS, driving millions in annualized incremental GMV across merchant cohorts",
     ],
   },
   {
@@ -32,8 +33,8 @@ const experiences = [
     location: "Toronto, ON",
     period: "Jan 2026 – Apr 2026",
     bullets: [
-      "Architected an end-to-end ML pipeline using XGBoost, dbt, and Airflow to predict conversion value for real-time ad auctions, generating a projected $5M in annualized incremental revenue",
-      "Engineered an online Multi-Armed Bandit (Thompson Sampling) framework for ad creative selection, mitigating the cold-start problem and boosting aggregate click-through rate by 25%",
+      "Architected an end-to-end real-time ad auction conversion-value prediction pipeline (XGBoost, dbt, Airflow), generating a projected $5M in annualized incremental revenue",
+      "Engineered an online Multi-Armed Bandit (Thompson Sampling) framework for ad creative selection, mitigating cold-start exploration bottlenecks and boosting aggregate click-through rate by 25%",
     ],
   },
   {
@@ -42,18 +43,18 @@ const experiences = [
     location: "Montreal, QC",
     period: "Sep 2025 – Dec 2025",
     bullets: [
-      "Designed active learning pipelines using uncertainty estimation to optimize data sampling efficiency, saving $40k in data acquisition costs for training in sparse-data regimes",
-      "Engineered generative geometric deep learning models (GNNs) for 3D graph-structured data, implementing multi-objective optimization to satisfy 94% of complex structural constraints",
+      "Designed uncertainty-guided active learning pipelines for sparse-data regimes, optimizing sample selection efficiency and saving $40K in data acquisition costs",
+      "Engineered generative geometric deep learning models (GNNs) over 3D graph-structured data with multi-objective optimization, satisfying 94% of complex structural constraints",
     ],
   },
   {
     title: "Machine Learning Research Intern",
-    company: "Recursion x NVIDIA",
+    company: "Recursion × NVIDIA",
     location: "Toronto, ON",
     period: "May 2025 – Aug 2025",
     bullets: [
-      "Developed multi-modal foundation models fusing computer vision and high-dimensional tabular data; optimized transformer attention mechanisms to increase inference throughput by 4x",
-      "Implemented domain adaptation and robust feature normalization techniques to handle distribution shifts across heterogeneous datasets, boosting out-of-distribution accuracy by 12%",
+      "Trained multi-modal foundation models fusing computer vision and high-dimensional tabular data; applied post-training quantization to transformer layers to increase inference throughput by 4×",
+      "Implemented domain adaptation and robust feature normalization to handle cross-dataset distribution shift, improving out-of-distribution accuracy by 12%",
     ],
   },
   {
@@ -62,8 +63,8 @@ const experiences = [
     location: "Ottawa, ON",
     period: "May 2024 – Apr 2025",
     bullets: [
-      "Engineered an MCP microservice to standardize retrieval of proprietary data from an internal training-data store, reducing data preparation latency by 60% for domain-specific LLM training",
-      "Built large-scale, Dockerized, Kubernetes-orchestrated microservices to source, validate, and register 100+ LLMs from Hugging Face into Nokia's MLflow-based model registry",
+      "Engineered an MCP microservice standardizing retrieval from internal training-data stores, cutting data preparation latency by 60% for domain-specific LLM training",
+      "Built Dockerized, Kubernetes-orchestrated pipelines to ingest, validate, and register 100+ Hugging Face LLMs into Nokia's MLflow-based model registry",
     ],
   },
   {
@@ -72,137 +73,159 @@ const experiences = [
     location: "Ottawa, ON",
     period: "May 2023 – Dec 2023",
     bullets: [
-      "Built an API integrating ChromaDB and an in-house LLM to convert natural language into structured Elasticsearch queries, adopted by 10+ Cisco engineering teams",
-      "Designed and maintained ETL pipelines using Apache Airflow to ingest, transform, and load 5TB+ of data from internal APIs and cloud storage into a centralized Snowflake warehouse",
+      "Built a retrieval API combining ChromaDB and an internal LLM for natural-language-to-Elasticsearch query generation, adopted by 10+ Cisco engineering teams",
+      "Designed and maintained Apache Airflow ETL pipelines ingesting and transforming 5TB+ of internal API and cloud data into a centralized Snowflake warehouse",
     ],
   },
 ];
 
 const projects = [
   {
-    title: "Scribble – Anonymous AR Graffiti",
-    tech: "Augmented Reality, zk-Proofs, Cohere, React, NextJS",
+    title: "Red Panda",
+    tech: "Next.js, TypeScript, Neon Auth, Search Ranking, Landed-Cost Engine",
     description:
-      "AR app for leaving anonymous, geotagged graffiti in physical spaces, using Cohere for content personalization and zk-proofs to grant secure, location-based access",
-    github: "https://github.com/SaiPaladugu/UofTHacks2025",
-    live: "https://dorahacks.io/buidl/21703/milestones",
-    award: "Winner - UofTHacks 2025",
+      "Live cross-border e-commerce search, product-ranking, and multi-agent landed-cost comparison copilot with active users, real-time FX/duty modeling, and price-snapshot tracking",
+    live: "https://red-panda-wine.vercel.app",
+    award: "Live Product · Active Users",
   },
   {
-    title: "Model Garden",
-    tech: "Python, MCPT, Bootstrap Inference, ib_async",
+    title: "Model Garden & Forward Platform",
+    tech: "Python, IBKR API, MCPT, Bootstrap Inference, ib_async",
     description:
-      "Trading system deployed live on IBKR, projected to beat the S&P 500 with half the drawdown",
+      "Pre-registered quantitative research workspace (660+ experiments) and durable multi-strategy IBKR forward-testing system using Monte Carlo permutation testing and bootstrap inference, targeting S&P 500 outperformance at half the drawdown",
     live: "https://modelgarden.vercel.app",
+    award: "Live Quant Platform",
+  },
+  {
+    title: "Bayesian Commerce Engine",
+    tech: "Python, Pydantic v2, DuckDB, Scikit-learn, GBDT, Bayesian Inference",
+    description:
+      "Contract-driven 6-stage resumable DAG for e-commerce demand forecasting and unit-economics optimization featuring cross-platform signal fusion, GBDT scoring, fad-decay detection, and a DuckDB persistence ledger",
+  },
+  {
+    title: "Scribble – Anonymous AR Graffiti",
+    tech: "Augmented Reality, zk-Proofs, Cohere, React, Next.js",
+    description:
+      "Location-verified AR app using Cohere for personalized spatial content ranking and zk-proofs for private geotagged access",
+    github: "https://github.com/SaiPaladugu/UofTHacks2025",
+    live: "https://dorahacks.io/buidl/21703/milestones",
+    award: "Winner – UofTHacks 2025",
   },
   {
     title: "TennisBoost",
-    tech: "Python, scikit-learn, LightGBM, XGBoost, CatBoost, Optuna",
+    tech: "Python, LightGBM, XGBoost, CatBoost, Optuna, Scikit-learn",
     description:
-      "Automated prediction system to identify market inefficiencies in ATP tennis odds, using a stacking ensemble model with custom time decay and ELO rating features",
+      "Automated market-inefficiency prediction system for ATP tennis odds using a stacking ensemble with custom time-decay and ELO rating features",
     github: "https://github.com/SaiPaladugu/TennisBoost",
   },
   {
     title: "MLBets",
     tech: "Python, statsmodels, XGBoost, Poisson Regression, SQL",
     description:
-      "ML model using Poisson regression and gradient boosting to identify profitable pitcher strikeout props in MLB, achieving consistent edges (~$500/month passive income)",
+      "Statistical ML pipeline combining Poisson regression and gradient boosting to identify mispriced MLB pitcher strikeout props",
   },
   {
-    title: "Brain Tumor Detection",
-    tech: "YOLOv8, Computer Vision, Medical AI",
+    title: "Topcheese Analytics",
+    tech: "Python, Next.js, TypeScript, Riot API, Cohort Benchmarking",
     description:
-      "Brain Tumor Detection using YOLOv8 on MRI Scans — advanced computer vision for medical diagnosis using object detection",
-    github: "https://github.com/SaiPaladugu/tumor-detection",
+      "Resumable Riot API telemetry ingestion pipeline, live Diamond-tier statistical benchmark cohort engine, and interactive coaching dashboard",
+    github: "https://github.com/SaiPaladugu/topcheese",
+    live: "https://topcheese044.vercel.app",
   },
   {
-    title: "MoodWave",
-    tech: "Spotify Web API, OpenAI GPT, Angular, Node.js, TypeScript",
+    title: "2048 Deep Q-Learning Agent",
+    tech: "Python, PyTorch, Reinforcement Learning, DQN, MCTS",
     description:
-      "AI mood-based Spotify playlist generator that uses sentiment analysis to create personalized music experiences",
-    github: "https://github.com/SaiPaladugu/moodWave",
-    live: "https://mood-wave.vercel.app/",
+      "PyTorch Deep Q-Learning agent with experience replay and target networks benchmarked directly against Monte Carlo Tree Search",
+    github: "https://github.com/SaiPaladugu/2048_DeepQ",
+  },
+  {
+    title: "Wildfire Cause Classification",
+    tech: "Python, Scikit-learn, Climate Data, Next.js",
+    description:
+      "End-to-end climate and fire-event ML classification study distinguishing human-caused versus natural wildfires with an interactive web explorer",
+    github: "https://github.com/SaiPaladugu/wildfires",
+    live: "https://wildfires-rho.vercel.app",
+  },
+  {
+    title: "GeoguessrAI",
+    tech: "Python, Computer Vision, PyTorch, Geolocation",
+    description:
+      "Computer vision geolocation system predicting global coordinates directly from street-level imagery",
+    github: "https://github.com/SaiPaladugu/GeoguessrAI",
   },
   {
     title: "GeoClone",
-    tech: "Angular, Google Maps & Street View API, TypeScript",
+    tech: "Angular, TypeScript, Google Maps & Street View API",
     description:
-      "A free alternative to Geoguessr, hosted and playable; averaging over 50 monthly users",
+      "Free hosted alternative to GeoGuessr averaging 50+ monthly active players",
     github: "https://github.com/SaiPaladugu/geoclone",
     live: "https://geoclone.vercel.app/",
   },
   {
-    title: "GeoguessrAI",
-    tech: "Python, Computer Vision, AI, Geolocation",
+    title: "Brain Tumor Detection",
+    tech: "YOLOv8, Computer Vision, Medical AI, PyTorch",
     description:
-      "AI-powered geolocation system that predicts locations from images using advanced computer vision and machine learning",
-    github: "https://github.com/SaiPaladugu/GeoguessrAI",
-  },
-  {
-    title: "2048 RL Agent",
-    tech: "Python, PyTorch, Reinforcement Learning, Deep Q-Learning",
-    description:
-      "Deep Q-Learning agent using PyTorch that autonomously learns and optimizes strategies to achieve high scores in 2048",
-    github: "https://github.com/SaiPaladugu/2048_DeepQ",
-  },
-  {
-    title: "Therien Ottawa South",
-    tech: "HTML, CSS, JavaScript, SCSS, Responsive Design",
-    description:
-      "Responsive website for a martial arts club — exchanged for a free lifetime membership",
-    github: "https://github.com/SaiPaladugu/TherienOttawaSouth",
-    live: "https://therienottawasouth.vercel.app/",
+      "Real-time object detection pipeline trained with YOLOv8 for automated brain tumor localization on MRI scans",
+    github: "https://github.com/SaiPaladugu/tumor-detection",
   },
 ];
 
 const skillGroups = [
   {
-    title: "Programming Languages",
-    skills: ["Python", "R", "Java", "C++", "SQL", "JavaScript", "Bash", "Scala"],
+    title: "Languages",
+    skills: ["Python", "SQL", "C++", "TypeScript", "R", "Java", "Bash"],
   },
   {
-    title: "ML & Data Science",
+    title: "ML & Modeling",
     skills: [
       "PyTorch",
       "TensorFlow",
       "XGBoost",
+      "LightGBM",
       "Scikit-learn",
-      "Keras",
       "Hugging Face",
+      "Online Bandits (Thompson Sampling)",
+      "Quantization",
+      "Transformers",
+      "GNNs",
       "Pandas",
       "NumPy",
-      "OpenCV",
     ],
   },
   {
-    title: "MLOps & DevOps",
+    title: "MLOps & Data Pipelines",
     skills: [
-      "Docker",
-      "Kubernetes",
       "Airflow",
       "dbt",
+      "Docker",
+      "Kubernetes",
       "MLflow",
-      "LangChain",
+      "Snowflake",
+      "DuckDB",
+      "Kafka",
       "Terraform",
-      "GitLab CI",
-      "Jenkins",
       "Argo Workflows",
-      "DVC",
-      "Git",
+      "LangChain",
     ],
   },
   {
-    title: "Cloud & API",
-    skills: ["AWS", "S3", "EC2", "SageMaker", "EKS", "Kafka", "FastAPI", "Flask"],
-  },
-  {
-    title: "Databases & Data Stores",
-    skills: ["MySQL", "MongoDB", "Elasticsearch", "Pinecone", "ChromaDB"],
+    title: "Cloud, APIs & Stores",
+    skills: [
+      "AWS (SageMaker, EKS, S3, EC2)",
+      "FastAPI",
+      "Next.js",
+      "Elasticsearch",
+      "ChromaDB",
+      "Pinecone",
+      "PostgreSQL",
+    ],
   },
 ];
 
 const honours = [
-  "Summa Cum Laude",
+  "With High Distinction",
+  "Lester Bowles Pearson Scholarship",
   "Harry S. Southam Scholarship",
   "Dale L. Sheehan Award",
 ];
@@ -423,7 +446,7 @@ export default function Home() {
               transition={{ delay: 0.05, duration: 0.7, ease: "easeOut" }}
               className="mb-5 text-xs font-medium uppercase tracking-[0.24em] text-white/60"
             >
-              Machine Learning Engineer · Shopify
+              Machine Learning Engineer II · Shopify
             </motion.p>
             <motion.h1
               initial={{ opacity: 0, y: 24 }}
@@ -437,11 +460,12 @@ export default function Home() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3, duration: 0.7, ease: "easeOut" }}
-              className="mt-7 max-w-[620px] text-base leading-relaxed text-white/68 md:text-xl"
+              className="mt-7 max-w-[640px] text-base leading-relaxed text-white/68 md:text-xl"
             >
-              Passionate about machine learning for drug discovery, predictive
-              modeling, and computer vision. B.CS Honours with a Math minor from
-              Carleton University.
+              Building production ML for Shopify Campaign Autopilot —
+              cross-channel budget allocation, real-time ad auctions, and online
+              bandits. Previously ML Research at Valence Labs (Mila) and
+              Recursion × NVIDIA.
             </motion.p>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -596,7 +620,7 @@ export default function Home() {
               Carleton University
             </h3>
             <p className="mt-0.5 text-sm text-white/60">
-              Bachelor of Computer Science (Honours), Minor in Math
+              Bachelor of Computer Science (Honours), Minor in Mathematics
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
               <span className="rounded-full border border-[#f4dfb8]/25 bg-[#f4dfb8]/10 px-3 py-1 text-xs font-medium text-[#f4dfb8]">
@@ -612,14 +636,6 @@ export default function Home() {
                 </span>
               ))}
             </div>
-          </EntryRow>
-          <EntryRow meta={<p>Sep 2018 – Jun 2021</p>}>
-            <h3 className="text-lg font-semibold text-white">
-              Colonel By Secondary School
-            </h3>
-            <p className="mt-0.5 text-sm text-white/60">
-              International Baccalaureate Diploma
-            </p>
           </EntryRow>
         </div>
       </Section>

@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://saipaladugu.com"),
-  title: "Sai Paladugu - Portfolio",
+  title: "Sai Paladugu — Machine Learning Engineer",
   description:
-    "Machine Learning Engineer II at Shopify. Passionate about ML for drug discovery, predictive modeling, and computer vision.",
+    "Machine Learning Engineer II at Shopify building Campaign Autopilot — cross-channel budget allocation, real-time ad auctions, and online bandits. Previously Valence Labs (Mila) and Recursion × NVIDIA.",
   openGraph: {
-    title: "Sai Paladugu - Portfolio",
+    title: "Sai Paladugu — Machine Learning Engineer",
     description:
-      "Machine Learning Engineer II at Shopify. Passionate about ML for drug discovery, predictive modeling, and computer vision.",
+      "Machine Learning Engineer II at Shopify building Campaign Autopilot — cross-channel budget allocation, real-time ad auctions, and online bandits. Previously Valence Labs (Mila) and Recursion × NVIDIA.",
     url: "/",
     siteName: "Sai Paladugu",
     type: "website",
