@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const writing = [
   {
-    href: "/convad",
+    href: "/writing/convad-bench",
     title:
       "ConvAdBench: Sub-50 ms Async Ad Sidecars, Conformal Risk Control, and DSIC Auctions",
     date: "Dec 2026",
@@ -78,15 +78,11 @@ const projects = [
   {
     name: "ConvAdBench",
     links: [
+      { label: "Writeup", href: "/writing/convad-bench", internal: true },
       { label: "Live Demo", href: "/convad", internal: true },
       {
         label: "GitHub",
         href: "https://github.com/SaiPaladugu/convad-bench",
-        internal: false,
-      },
-      {
-        label: "Report",
-        href: "https://github.com/SaiPaladugu/convad-bench/blob/main/REPORT.md",
         internal: false,
       },
     ],

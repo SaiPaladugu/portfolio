@@ -9,12 +9,12 @@ export const metadata: Metadata = {
 
 const posts = [
   {
-    href: "/convad",
+    href: "/writing/convad-bench",
     date: "Dec 2026",
     title:
       "ConvAdBench: Sub-50 ms Async Ad Sidecars, Conformal Risk Control, and DSIC Auctions",
     summary:
-      "Interactive RTX 3070 Ti replay demo and empirical findings across 3,216 dialogues and 10K Amazon ESCI SKUs: Turn-16 KV prefix-cache crossover, 4-bit quantization tail-calibration drift, finite-sample LTT-FST vs vacuous SCRC-I, and spam-proof mixed CPC/CPM auctions.",
+      "Clean-room conversational ads benchmark (3,216 dialogues, 10K Amazon ESCI SKUs) and sub-50 ms ONNX/GGUF sidecar: Turn-16 KV prefix-cache crossover, 4-bit quantization tail drift, finite-sample LTT-FST vs vacuous SCRC-I, and spam-proof DSIC mixed auctions.",
   },
   {
     href: "/writing/model-garden",
