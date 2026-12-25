@@ -2,6 +2,12 @@ import Link from "next/link";
 
 const writing = [
   {
+    href: "/convad",
+    title:
+      "ConvAdBench: Sub-50 ms Async Ad Sidecars, Conformal Risk Control, and DSIC Auctions",
+    date: "Dec 2026",
+  },
+  {
     href: "/writing/model-garden",
     title:
       "Pre-Registered Quantitative Evaluation: Separating Software Defects From Economic Signal",
@@ -92,35 +98,6 @@ const projects = [
     links: [{ label: "Writeup", href: "/writing/model-garden", internal: true }],
     description:
       "Pre-registered quantitative research and paper forward-testing platform (660+ logged experiments) enforcing locked pre-return specs, Monte Carlo permutation testing, bootstrap inference, and exchange-tape replay audits.",
-  },
-  {
-    name: "TennisBoost",
-    links: [
-      {
-        label: "GitHub",
-        href: "https://github.com/SaiPaladugu/TennisBoost",
-        internal: false,
-      },
-    ],
-    description:
-      "Strictly chronological ATP match prediction stack across 149K+ matches combining LightGBM, XGBoost, and CatBoost with surface-specific ELO and time-decay features without lookahead leakage.",
-  },
-  {
-    name: "Scribble",
-    links: [
-      {
-        label: "GitHub",
-        href: "https://github.com/SaiPaladugu/UofTHacks2025",
-        internal: false,
-      },
-      {
-        label: "Demo",
-        href: "https://dorahacks.io/buidl/21703/milestones",
-        internal: false,
-      },
-    ],
-    description:
-      "Winner, UofTHacks 2025. Location-verified AR app using Cohere spatial ranking and zero-knowledge proofs for private geotagged access.",
   },
 ];
 
