@@ -81,26 +81,20 @@ const experiences = [
 
 const projects = [
   {
-    title: "Red Panda",
-    tech: "Next.js, TypeScript, Neon Auth, Search Ranking, Landed-Cost Engine",
-    description:
-      "Live cross-border e-commerce search, product-ranking, and multi-agent landed-cost comparison copilot with active users, real-time FX/duty modeling, and price-snapshot tracking",
-    live: "https://red-panda-wine.vercel.app",
-    award: "Live Product · Active Users",
-  },
-  {
     title: "Model Garden & Forward Platform",
     tech: "Python, IBKR API, MCPT, Bootstrap Inference, ib_async",
     description:
-      "Pre-registered quantitative research workspace (660+ experiments) and durable multi-strategy IBKR forward-testing system using Monte Carlo permutation testing and bootstrap inference, targeting S&P 500 outperformance at half the drawdown",
+      "Pre-registered quantitative research workspace (660+ experiments) and durable multi-strategy IBKR paper forward-testing system using Monte Carlo permutation testing and bootstrap inference, targeting S&P 500 outperformance at half the drawdown",
     live: "https://modelgarden.vercel.app",
-    award: "Live Quant Platform",
+    award: "Pre-Registered Quant Platform",
   },
   {
-    title: "Bayesian Commerce Engine",
-    tech: "Python, Pydantic v2, DuckDB, Scikit-learn, GBDT, Bayesian Inference",
+    title: "2048 Deep Q-Learning Agent",
+    tech: "Python, PyTorch, Gymnasium, Multi-Scale CNN, DQN",
     description:
-      "Contract-driven 6-stage resumable DAG for e-commerce demand forecasting and unit-economics optimization featuring cross-platform signal fusion, GBDT scoring, fad-decay detection, and a DuckDB persistence ledger",
+      "PyTorch multi-scale CNN Deep Q-Network with 100K-transition experience replay, target networks, and reward shaping in a custom Gymnasium environment, reaching 4096 tiles (55K+ score) across 1,000-game evaluations",
+    github: "https://github.com/SaiPaladugu/2048_DeepQ",
+    award: "Deep Reinforcement Learning",
   },
   {
     title: "Scribble – Anonymous AR Graffiti",
@@ -115,29 +109,8 @@ const projects = [
     title: "TennisBoost",
     tech: "Python, LightGBM, XGBoost, CatBoost, Optuna, Scikit-learn",
     description:
-      "Automated market-inefficiency prediction system for ATP tennis odds using a stacking ensemble with custom time-decay and ELO rating features",
+      "Chronologically validated ATP match prediction pipeline (149K+ matches) combining LightGBM, XGBoost, and CatBoost stacking with surface-specific ELO and time-decay features",
     github: "https://github.com/SaiPaladugu/TennisBoost",
-  },
-  {
-    title: "MLBets",
-    tech: "Python, statsmodels, XGBoost, Poisson Regression, SQL",
-    description:
-      "Statistical ML pipeline combining Poisson regression and gradient boosting to identify mispriced MLB pitcher strikeout props",
-  },
-  {
-    title: "Topcheese Analytics",
-    tech: "Python, Next.js, TypeScript, Riot API, Cohort Benchmarking",
-    description:
-      "Resumable Riot API telemetry ingestion pipeline, live Diamond-tier statistical benchmark cohort engine, and interactive coaching dashboard",
-    github: "https://github.com/SaiPaladugu/topcheese",
-    live: "https://topcheese044.vercel.app",
-  },
-  {
-    title: "2048 Deep Q-Learning Agent",
-    tech: "Python, PyTorch, Reinforcement Learning, DQN, MCTS",
-    description:
-      "PyTorch Deep Q-Learning agent with experience replay and target networks benchmarked directly against Monte Carlo Tree Search",
-    github: "https://github.com/SaiPaladugu/2048_DeepQ",
   },
   {
     title: "Wildfire Cause Classification",
@@ -148,11 +121,10 @@ const projects = [
     live: "https://wildfires-rho.vercel.app",
   },
   {
-    title: "GeoguessrAI",
-    tech: "Python, Computer Vision, PyTorch, Geolocation",
+    title: "MLBets",
+    tech: "Python, statsmodels, XGBoost, Poisson Regression, SQL",
     description:
-      "Computer vision geolocation system predicting global coordinates directly from street-level imagery",
-    github: "https://github.com/SaiPaladugu/GeoguessrAI",
+      "Statistical ML pipeline combining Poisson regression and gradient boosting to identify mispriced MLB pitcher strikeout props",
   },
   {
     title: "GeoClone",
@@ -161,6 +133,13 @@ const projects = [
       "Free hosted alternative to GeoGuessr averaging 50+ monthly active players",
     github: "https://github.com/SaiPaladugu/geoclone",
     live: "https://geoclone.vercel.app/",
+  },
+  {
+    title: "GeoguessrAI",
+    tech: "Python, Computer Vision, TensorFlow, Keras, MobileNetV2",
+    description:
+      "Computer vision geolocation classifier predicting city locations directly from single Google Street View images",
+    github: "https://github.com/SaiPaladugu/GeoguessrAI",
   },
   {
     title: "Brain Tumor Detection",
@@ -417,7 +396,7 @@ export default function Home() {
 
   return (
     <main className="relative text-white">
-      {/* Persistent aurora backdrop — fixed to the viewport, content scrolls over it */}
+      {/* Persistent aurora backdrop: fixed to the viewport, content scrolls over it */}
       <SilkAurora
         aria-hidden="true"
         globalPointer
@@ -462,7 +441,7 @@ export default function Home() {
               transition={{ delay: 0.3, duration: 0.7, ease: "easeOut" }}
               className="mt-7 max-w-[640px] text-base leading-relaxed text-white/68 md:text-xl"
             >
-              Building production ML for Shopify Campaign Autopilot —
+              Building production ML for Shopify Campaign Autopilot:
               cross-channel budget allocation, real-time ad auctions, and online
               bandits. Previously ML Research at Valence Labs (Mila) and
               Recursion × NVIDIA.
@@ -587,7 +566,7 @@ export default function Home() {
                       href={project.live}
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label={`${project.title} — live`}
+                      aria-label={`${project.title} (live)`}
                       className="p-1 text-white/50 transition-colors hover:text-white"
                     >
                       <ArrowUpRight className="h-4 w-4" />
