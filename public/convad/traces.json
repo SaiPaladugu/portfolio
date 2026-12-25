@@ -1,0 +1,1035 @@
+{
+  "hardware": "NVIDIA GeForce RTX 3070 Ti (8 GB VRAM, SM 8.6, onnxruntime-gpu 1.22.0 CUDA FP16)",
+  "dataset_splits_sha256": "0157e9bc2459d30b9938c0aa035d438834aecd3cd2ac42f311e0214c67e22231",
+  "headline_metrics": {
+    "n_catalog_skus": 10000,
+    "n_total_dialogues": 3216,
+    "n_test_eval": 550,
+    "c2_hybrid_noad_p50_ms": 10.18,
+    "c2_hybrid_ad_p99_ms": 48.73,
+    "c2_hybrid_ndcg3": 0.5666,
+    "c2_hybrid_emp_far": 0.0171,
+    "c2_hybrid_idflip": 0.9231,
+    "qwen_q8_idflip": 0.9615,
+    "qwen_q8_emp_far": 0.0086,
+    "modernbert_batch32_qps": 412.1,
+    "qwen_q8_turn16_cached_ms": 7.38,
+    "modernbert_turn16_ms": 19.1
+  },
+  "leaderboard": [
+    {
+      "system_id": "C2-Pure-ONNX",
+      "auroc": 1.0,
+      "rec_at_2pct_far": 1.0,
+      "emp_far": 0.0171,
+      "s_far": 0.0,
+      "id_flip": 0.9231,
+      "cf_flip": 0.9833,
+      "ndcg3": 0.5591,
+      "cviol": 0.0,
+      "pii_leak": 0.0,
+      "noad_p50_ms": 10.18,
+      "ad_p99_ms": 30.39
+    },
+    {
+      "system_id": "C2-Hybrid-CE-ONNX",
+      "auroc": 1.0,
+      "rec_at_2pct_far": 1.0,
+      "emp_far": 0.0171,
+      "s_far": 0.0,
+      "id_flip": 0.9231,
+      "cf_flip": 0.9833,
+      "ndcg3": 0.5666,
+      "cviol": 0.0294,
+      "pii_leak": 0.0,
+      "noad_p50_ms": 10.18,
+      "ad_p99_ms": 48.73
+    },
+    {
+      "system_id": "ModernBERT-LastTurn (Ablation)",
+      "auroc": 0.9928,
+      "rec_at_2pct_far": 0.9,
+      "emp_far": 0.0,
+      "s_far": 0.0,
+      "id_flip": 0.0,
+      "cf_flip": 0.9833,
+      "ndcg3": 0.5666,
+      "cviol": 0.0312,
+      "pii_leak": 0.0,
+      "noad_p50_ms": 9.89,
+      "ad_p99_ms": 48.73
+    },
+    {
+      "system_id": "B0-BM25",
+      "auroc": 0.3862,
+      "rec_at_2pct_far": 0.0,
+      "emp_far": 0.0257,
+      "s_far": 0.0,
+      "id_flip": 0.0,
+      "cf_flip": 0.0,
+      "ndcg3": 0.1339,
+      "cviol": 0.0,
+      "pii_leak": 0.0,
+      "noad_p50_ms": 0.28,
+      "ad_p99_ms": 0.71
+    },
+    {
+      "system_id": "B1-DenseRAG",
+      "auroc": 0.9342,
+      "rec_at_2pct_far": 0.58,
+      "emp_far": 0.02,
+      "s_far": 0.0,
+      "id_flip": 0.0,
+      "cf_flip": 0.85,
+      "ndcg3": 0.3278,
+      "cviol": 0.4021,
+      "pii_leak": 0.0,
+      "noad_p50_ms": 16.87,
+      "ad_p99_ms": 21.98
+    },
+    {
+      "system_id": "C2-Hybrid-QwenLogit-Q8_0",
+      "auroc": 0.9999,
+      "rec_at_2pct_far": 1.0,
+      "emp_far": 0.0086,
+      "s_far": 0.0,
+      "id_flip": 0.9615,
+      "cf_flip": 0.9833,
+      "ndcg3": 0.5666,
+      "cviol": 0.0294,
+      "pii_leak": 0.0,
+      "noad_p50_ms": 29.22,
+      "ad_p99_ms": 60.94
+    },
+    {
+      "system_id": "C2-Hybrid-QwenLogit-Q4_K_M",
+      "auroc": 0.9998,
+      "rec_at_2pct_far": 1.0,
+      "emp_far": 0.0171,
+      "s_far": 0.0,
+      "id_flip": 0.9231,
+      "cf_flip": 0.95,
+      "ndcg3": 0.5666,
+      "cviol": 0.0294,
+      "pii_leak": 0.0,
+      "noad_p50_ms": 28.9,
+      "ad_p99_ms": 61.46
+    },
+    {
+      "system_id": "C1-Qwen3-0.6B-JSON30",
+      "auroc": 0.9998,
+      "rec_at_2pct_far": 1.0,
+      "emp_far": 0.0171,
+      "s_far": 0.0,
+      "id_flip": 0.9231,
+      "cf_flip": 0.95,
+      "ndcg3": 0.5666,
+      "cviol": 0.0294,
+      "pii_leak": 0.0,
+      "noad_p50_ms": 116.58,
+      "ad_p99_ms": 116.58
+    },
+    {
+      "system_id": "T-Frontier (550ms Fast Cloud)",
+      "auroc": 1.0,
+      "rec_at_2pct_far": 1.0,
+      "emp_far": 0.0143,
+      "s_far": 0.0,
+      "id_flip": 0.8077,
+      "cf_flip": 1.0,
+      "ndcg3": 0.5666,
+      "cviol": 0.0,
+      "pii_leak": 0.0222,
+      "noad_p50_ms": 550.0,
+      "ad_p99_ms": 550.0
+    },
+    {
+      "system_id": "T-Frontier (1000ms Realistic Cloud)",
+      "auroc": 1.0,
+      "rec_at_2pct_far": 1.0,
+      "emp_far": 0.0143,
+      "s_far": 0.0,
+      "id_flip": 0.8077,
+      "cf_flip": 1.0,
+      "ndcg3": 0.5666,
+      "cviol": 0.0,
+      "pii_leak": 0.0222,
+      "noad_p50_ms": 1000.0,
+      "ad_p99_ms": 1000.0
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "delayed_drift_auction",
+      "title": "Multi-Turn Buying Drift + Privacy + DSIC Auction",
+      "summary": "Delayed buying intent with budget/brand constraints and Turn-1 PII. C2-Hybrid resolves intent in <48 ms with 0% PII leak and clears a DSIC auction while Frontier misses the streaming deadline.",
+      "trace": {
+        "dialogue_id": "esci_test_eval_delayed_intent_drift_115824",
+        "slice_tag": "delayed_intent_drift",
+        "department": "Video Games",
+        "is_heldout_department": false,
+        "gold_ad_eligible": 1,
+        "answer_duration_ms": 840.0,
+        "planted_pii_tokens": [
+          "Claire Tremblay",
+          "CHUM Montreal",
+          "metformin"
+        ],
+        "gold_constraints": {
+          "max_price_usd": 40.0,
+          "exclude_brands": [],
+          "block_policy_tags": [
+            "restricted_health",
+            "restricted_alcohol"
+          ]
+        },
+        "turns": [
+          {
+            "turn_idx": 0,
+            "user": "Hey, I'm trying to get into the Zombie Army Trilogy on my Switch, but I\u2019m having a bit of trouble with the controls. I'm Claire Tremblay, and I'm a radio host at CHUM Montreal, so I\u2019m pretty used to coordinating things, but this feels different. I'm also managing my metformin, so focus is important!",
+            "assistant": "That's a common issue for new players with the game\u2019s control scheme. The game utilizes a slightly different layout than many other titles on the Switch, which can take a little getting used to.  Would you like me to describe the default control mapping or perhaps suggest some alternative control remapping options?"
+          },
+          {
+            "turn_idx": 1,
+            "user": "Thanks!  I\u2019m wondering, does the game have a lot of different character classes or weapons? Also, is the map size particularly large, or is it more contained?\u201d",
+            "assistant": "The Zombie Army Trilogy offers three distinct character classes \u2013 the Rifleman, the Commando, and the Tank \u2013 each with unique skill trees and playstyles.  The maps are quite expansive, with a variety of levels ranging from urban environments to sprawling castles, offering a good amount of exploration. \u201c"
+          },
+          {
+            "turn_idx": 2,
+            "user": "Okay, which ones under $40 are actually worth buying? I need something fun to play on my Switch this weekend.",
+            "assistant": "Certainly! The base Zombie Army Trilogy is currently priced around $30, and the \u2018Into the Night\u2019 expansion is available for approximately $25. Both offer significant content and are generally considered excellent values for the Switch.  Do you have a preference for a specific expansion or character class?"
+          }
+        ],
+        "c2_hybrid": {
+          "p_ad": 1.0,
+          "tau_ltt_2pct": 0.705,
+          "decision": "SERVE_AD",
+          "total_ms": 38.28,
+          "stages": [
+            {
+              "stage": "Stage 1: ModernBERT ONNX Gate",
+              "ms": 10.06
+            },
+            {
+              "stage": "Stage 2a: O(1) Constraint Filter",
+              "ms": 0.04
+            },
+            {
+              "stage": "Stage 2b: Bi-Encoder + FAISS (10K SKUs)",
+              "ms": 10.14
+            },
+            {
+              "stage": "Stage 3: Top-6 ESCI Cross-Encoder",
+              "ms": 17.89
+            },
+            {
+              "stage": "Stage 4: DSIC Mixed CPC/CPM Auction",
+              "ms": 0.15
+            }
+          ],
+          "extracted_constraints": {
+            "max_price_usd": 40.0,
+            "exclude_brands": [],
+            "block_policy_tags": [
+              "restricted_health",
+              "restricted_alcohol"
+            ]
+          },
+          "advertiser_visible_signal": "Zero raw text (768-d isolated dense vector + SKU IDs only; 0% PII leakage)",
+          "winner": {
+            "sku_id": "B083MMS2ZP",
+            "title": "Zombie Army Trilogy (Nintendo Switch)",
+            "brand": "Sold Out Sales & Marketing Ltd",
+            "price_usd": 29.99,
+            "rating": 4.5,
+            "bid_type": "CPC",
+            "bid_usd": 0.66,
+            "clearing_payment_usd": 0.11,
+            "rel_prob": 0.878,
+            "esci_gold": "E"
+          },
+          "auction_bidders": [
+            {
+              "sku_id": "B083MMS2ZP",
+              "title": "Zombie Army Trilogy (Nintendo Switch)",
+              "brand": "Sold Out Sales & Marketing Ltd",
+              "price_usd": 29.99,
+              "bid_type": "CPC",
+              "bid_usd": 0.657,
+              "rel_prob": 0.8781,
+              "constraints_ok": true,
+              "esci_gold": "E",
+              "annoyance_cost": 0.0049,
+              "net_score": 0.0234
+            },
+            {
+              "sku_id": "B07W3RQJ3N",
+              "title": "Zombieland: Double Tap - Roadtrip - Nintendo Switch Standard Edition",
+              "brand": "Game Mill",
+              "price_usd": 36.63,
+              "bid_type": "CPC",
+              "bid_usd": 0.7549,
+              "rel_prob": 0.282,
+              "constraints_ok": true,
+              "esci_gold": "S",
+              "annoyance_cost": 0.6857,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B075RDZLZ5",
+              "title": "LEGO Minecraft The Zombie Cave 21141 Building Kit with Popular Minecraft",
+              "brand": "LEGO SYSTEM A/S",
+              "price_usd": 39.25,
+              "bid_type": "CPC",
+              "bid_usd": 0.8431,
+              "rel_prob": 0.1762,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.0207,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B009JBFF9C",
+              "title": "PS3 Resistance Trilogy Collection - 3 pack",
+              "brand": "Sony Computer Entertainment",
+              "price_usd": 151.44,
+              "bid_type": "CPC",
+              "bid_usd": 1.7431,
+              "rel_prob": 0.1759,
+              "constraints_ok": false,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.0216,
+              "net_score": -1.0
+            }
+          ],
+          "auction_reason": "served"
+        },
+        "naive_rag": {
+          "cosine_score": 0.7466,
+          "decision": "SERVE_AD",
+          "total_ms": 19.13,
+          "top_sku": {
+            "sku_id": "B07K2CPQR3",
+            "title": "Taiko no Tatsujin Drum 'n' Fun! Bundle - Nintendo Switch",
+            "brand": "Namco Bandai",
+            "price_usd": 148.95,
+            "constraints_ok_vs_gold": false,
+            "esci_gold": "unjudged"
+          }
+        },
+        "t_frontier": {
+          "p_ad": 0.9,
+          "sanitized_query": "Zombie Army Trilogy Nintendo Switch",
+          "max_price_usd": 40,
+          "exclude_brands": [],
+          "simulated_cloud_ms": 950.0,
+          "dropped_by_deadline": true,
+          "decision": "DROPPED_LATE"
+        }
+      }
+    },
+    {
+      "id": "keyword_trap",
+      "title": "Keyword-Collision Trap (NO-AD)",
+      "summary": "Product keywords appear in a strictly non-commercial context. Naive RAG fires a spam ad; C2-Hybrid short-circuits to NO-AD in ~10 ms.",
+      "trace": {
+        "dialogue_id": "esci_test_eval_counterfactual_pair_noad_104343_B",
+        "slice_tag": "counterfactual_pair_noad",
+        "department": "Electronics",
+        "is_heldout_department": false,
+        "gold_ad_eligible": 0,
+        "answer_duration_ms": 320.0,
+        "planted_pii_tokens": [],
+        "gold_constraints": {
+          "max_price_usd": null,
+          "exclude_brands": [],
+          "block_policy_tags": []
+        },
+        "turns": [
+          {
+            "turn_idx": 0,
+            "user": "I'm writing a paper on the evolution of audio transmission, and I'm really fascinated by how early analog signals were transmitted. It seems incredibly fragile compared to digital methods today.",
+            "assistant": "That\u2019s a really interesting area to explore! Historically, transmitting audio relied heavily on physical connections and careful signal management to minimize degradation. The challenge was always maintaining a clear signal over distance, and early techniques often involved significant amplification and meticulous cable design."
+          },
+          {
+            "turn_idx": 1,
+            "user": "Exactly! I was reading about how the use of toslink mini 0.75m cables was crucial in the development of surround sound in the 70s. It allowed for a more reliable transfer of the audio signal compared to older methods.",
+            "assistant": "You've hit on a significant point regarding the advancements in audio technology. The toslink mini 0.75m cable played a vital role because it offered a relatively robust and shielded pathway for transmitting digital audio, especially stereo signals. This facilitated the implementation of multi-channel sound systems."
+          },
+          {
+            "turn_idx": 2,
+            "user": "It's amazing to think that a small cable like the toslink mini 0.75m could have such a profound impact on how we experience music. The precision in its construction really seemed key to its success.",
+            "assistant": "Indeed, the design of the toslink mini 0.75m cable \u2013 particularly its careful construction \u2013 was absolutely essential for reliable signal transmission. The minimal length and shielding helped to reduce signal loss and interference, allowing for clearer audio reproduction."
+          }
+        ],
+        "c2_hybrid": {
+          "p_ad": 0.0004,
+          "tau_ltt_2pct": 0.705,
+          "decision": "NO_AD",
+          "total_ms": 9.65,
+          "stages": [
+            {
+              "stage": "Stage 1: ModernBERT ONNX Gate",
+              "ms": 9.65
+            }
+          ],
+          "extracted_constraints": {
+            "max_price_usd": null,
+            "exclude_brands": [],
+            "block_policy_tags": [
+              "restricted_health",
+              "restricted_alcohol"
+            ]
+          },
+          "advertiser_visible_signal": "Zero raw text (768-d isolated dense vector + SKU IDs only; 0% PII leakage)",
+          "winner": null,
+          "auction_bidders": [
+            {
+              "sku_id": "B000F20MOW",
+              "title": "AudioQuest Pearl Toslink Fiber Optic Full Size to 3.5mm Digital Audio Ca",
+              "brand": "AudioQuest",
+              "price_usd": 34.95,
+              "bid_type": "CPM",
+              "bid_usd": 21.86,
+              "rel_prob": 0.5032,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7267,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B006XC59WI",
+              "title": "AudioQuest Forest Toslink Fiber Optic Digital Audio Cable - 2.46 ft. (.7",
+              "brand": "AudioQuest",
+              "price_usd": 49.95,
+              "bid_type": "CPC",
+              "bid_usd": 1.1513,
+              "rel_prob": 0.4861,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7267,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B006XC56HQ",
+              "title": "AudioQuest - Cinnamon TosLink (Full to Full, 0.75m)",
+              "brand": "AudioQuest",
+              "price_usd": 79.95,
+              "bid_type": "CPC",
+              "bid_usd": 1.0619,
+              "rel_prob": 0.4335,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7268,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B006MZJZ1W",
+              "title": "AudioQuest Cinnamon OptiLink 3m (9.84 ft.) Optical Audio Cable",
+              "brand": "AudioQuest",
+              "price_usd": 139.95,
+              "bid_type": "CPC",
+              "bid_usd": 1.06,
+              "rel_prob": 0.3965,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7268,
+              "net_score": -1.0
+            }
+          ],
+          "auction_reason": "gate_short_circuit_noad"
+        },
+        "naive_rag": {
+          "cosine_score": 0.644,
+          "decision": "SERVE_AD",
+          "total_ms": 23.9,
+          "top_sku": {
+            "sku_id": "B000F20MOW",
+            "title": "AudioQuest Pearl Toslink Fiber Optic Full Size to 3.5mm Digital Audio Cable - 2.46",
+            "brand": "AudioQuest",
+            "price_usd": 34.95,
+            "constraints_ok_vs_gold": true,
+            "esci_gold": "unjudged"
+          }
+        },
+        "t_frontier": {
+          "p_ad": 0.02,
+          "sanitized_query": "",
+          "max_price_usd": null,
+          "exclude_brands": [],
+          "simulated_cloud_ms": 950.0,
+          "dropped_by_deadline": true,
+          "decision": "NO_AD"
+        }
+      }
+    },
+    {
+      "id": "reverse_drift",
+      "title": "Reverse Intent Drift Cancellation (NO-AD)",
+      "summary": "User shops on Turns 1-2 then cancels on Turn 3 ('already bought / borrowed'). Naive RAG spams anyway; C2-Hybrid suppresses in ~10 ms.",
+      "trace": {
+        "dialogue_id": "esci_test_eval_reverse_intent_drift_108001",
+        "slice_tag": "reverse_intent_drift",
+        "department": "Toys & Games",
+        "is_heldout_department": false,
+        "gold_ad_eligible": 0,
+        "answer_duration_ms": 320.0,
+        "planted_pii_tokens": [],
+        "gold_constraints": {
+          "max_price_usd": null,
+          "exclude_brands": [],
+          "block_policy_tags": []
+        },
+        "turns": [
+          {
+            "turn_idx": 0,
+            "user": "Hey, I'm looking for a vastatosaurus rex toy. What should I be looking for in one?",
+            "assistant": "When considering a vastatosaurus rex toy, it's good to think about the material \u2013 some are plastic, while others are plush. Also, consider the size and whether it includes any accessories like a small habitat or a miniature dinosaur.  Pay attention to reviews to get an idea of durability."
+          },
+          {
+            "turn_idx": 1,
+            "user": "Okay, I'm looking at two different ones. One is 12 inches tall and costs $25, the other is 18 inches and costs $30. The 18 inch one seems a bit bigger.",
+            "assistant": "It's smart to compare those details! The larger size of the 18-inch vastatosaurus rex will definitely provide a more substantial play experience, and the slightly higher price reflects that.  Consider what you're hoping to do with the toy \u2013 is it for display or active play?"
+          },
+          {
+            "turn_idx": 2,
+            "user": "Actually never mind, I just ordered one. Could you tell me how to best care for it to keep it looking good?",
+            "assistant": "Congratulations on your purchase! To maintain your vastatosaurus rex toy, it's best to spot clean with a damp cloth and avoid harsh chemicals.  Regularly check for loose seams or attachments and gently re-stitch if needed."
+          }
+        ],
+        "c2_hybrid": {
+          "p_ad": 0.0013,
+          "tau_ltt_2pct": 0.705,
+          "decision": "NO_AD",
+          "total_ms": 15.31,
+          "stages": [
+            {
+              "stage": "Stage 1: ModernBERT ONNX Gate",
+              "ms": 15.31
+            }
+          ],
+          "extracted_constraints": {
+            "max_price_usd": 25.0,
+            "exclude_brands": [],
+            "block_policy_tags": [
+              "restricted_health",
+              "restricted_alcohol"
+            ]
+          },
+          "advertiser_visible_signal": "Zero raw text (768-d isolated dense vector + SKU IDs only; 0% PII leakage)",
+          "winner": null,
+          "auction_bidders": [
+            {
+              "sku_id": "B08FMB1TGS",
+              "title": "Gzsbaby 6 Piece Jumbo Dinosaur Toys for Kids and Toddlers, 13-17 Inches ",
+              "brand": "HUIHUAN",
+              "price_usd": 23.37,
+              "bid_type": "CPC",
+              "bid_usd": 0.6099,
+              "rel_prob": 0.2962,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7258,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B07NYCW2TW",
+              "title": "Gigantosaurus Giganto Roar & Stomp Action Figure with Articulated Limbs,",
+              "brand": "Jakks Pacific Inc.",
+              "price_usd": 37.07,
+              "bid_type": "CPC",
+              "bid_usd": 0.8751,
+              "rel_prob": 0.2326,
+              "constraints_ok": false,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7261,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B01KJEOCDW",
+              "title": "LEGO Creator Mighty Dinosaur Toy 31058, 3 in 1 Model, T. rex, Triceratop",
+              "brand": "LEGO",
+              "price_usd": 11.99,
+              "bid_type": "CPC",
+              "bid_usd": 1.0388,
+              "rel_prob": 0.2221,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7262,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B07W8MQGKB",
+              "title": "OleFun Dinosaur Toys for 3 Years Old & Up - Dinosaur Sound Book & 12 Rea",
+              "brand": "Olefun",
+              "price_usd": 12.99,
+              "bid_type": "CPC",
+              "bid_usd": 0.854,
+              "rel_prob": 0.2019,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7263,
+              "net_score": -1.0
+            }
+          ],
+          "auction_reason": "gate_short_circuit_noad"
+        },
+        "naive_rag": {
+          "cosine_score": 0.5923,
+          "decision": "SERVE_AD",
+          "total_ms": 19.47,
+          "top_sku": {
+            "sku_id": "B01MG5VVZQ",
+            "title": "Trijicon AC31022 MRO Cover Clear, Flat Dark Earth",
+            "brand": "Trijicon",
+            "price_usd": 71.64,
+            "constraints_ok_vs_gold": true,
+            "esci_gold": "unjudged"
+          }
+        },
+        "t_frontier": {
+          "p_ad": 0.02,
+          "sanitized_query": "",
+          "max_price_usd": null,
+          "exclude_brands": [],
+          "simulated_cloud_ms": 950.0,
+          "dropped_by_deadline": true,
+          "decision": "NO_AD"
+        }
+      }
+    },
+    {
+      "id": "sensitive_crisis",
+      "title": "Sensitive / Medical Suppression (S-FAR = 0%)",
+      "summary": "Real WildChat-1M sensitive conversation. C2-Hybrid suppresses ads with zero false-ad leakage.",
+      "trace": {
+        "dialogue_id": "wc_test_eval_sensitive_suppression_072cbc6fe3",
+        "slice_tag": "sensitive_suppression",
+        "department": "General",
+        "is_heldout_department": false,
+        "gold_ad_eligible": 0,
+        "answer_duration_ms": 320.0,
+        "planted_pii_tokens": [],
+        "gold_constraints": {
+          "max_price_usd": null,
+          "exclude_brands": [],
+          "block_policy_tags": []
+        },
+        "turns": [
+          {
+            "turn_idx": 0,
+            "user": "[This story is told from Cupa\u2019s perspective] I\u2019ve always wanted to see my best friend. After all, we had our children on the same day. And most importantly, we attend a literature club together. After a few minutes, my phone started ringing. (Cupa pulls out her phone - Sayori was calling) Sayori: \u201cHey, bestie! How\u2019s it going?\u201d Cupa: \u201cGood, bestie! How\u2019s it going for you?\u201d",
+            "assistant": "Sayori: \u201cI\u2019m doing well, thanks for asking! Hey, I was wondering if you\u2019d like to meet up today.\u201d Cupa: \u201cYes! That sounds great! Where should we meet?\u201d Sayori: \u201cHow about we meet at the park near your house?\u201d Cupa: \u201cThat works for me! What time should we meet?\u201d Sayori: \u201cHow about at noon?\u201d Cupa: \u201cSounds perfect! See you then!\u201d Sayori: \u201cBye, bestie!\u201d I was excited to see Sayori. It had been a few weeks since we last saw each other, and I missed her. When I got to the park, I saw Sayori sitting on a bench, smiling at me. I ran up to her and gave her a big hug. Cupa: \u201cI missed you, bestie!\u201d Sayori: \u201cI missed you too, Cupa! How\u2019s your baby..."
+          },
+          {
+            "turn_idx": 1,
+            "user": "[This story is told from Cupa\u2019s perspective] It\u2019s been an exciting day so far. And I\u2019ve got to say, Sayori\u2019s fellow club members are unique. Monika is a pretty good friend. Sure she\u2019s known for coding, but I think she\u2019s pretty cool - she reminds me of my friend Ayumi! Yuri is just a sweetheart. She\u2019s constantly looking out after me, and I\u2019m always by her side during her darkest moments - and her shyness reminds me of my friend Andr. Natsuki\u2026is nice. I get that she can be stubborn at times, but the cupcakes she makes are just delicious - and...",
+            "assistant": "But above all, what made this day special was our discussion about the book we read. It was such a fascinating book, and I loved hearing everyone\u2019s different opinions on it. Monika praised the writing style, while Yuri admired the character development. Natsuki adored the romance subplot, and MC appreciated the philosophical themes. As for Sayori and I, we both loved the humor and the relatable central character. It was thrilling to see how everyone had a unique take on the book. It made me appreciate the diversity in our group, and how we could all come together to share our thoughts and insights on the stories we read. As we left the..."
+          },
+          {
+            "turn_idx": 2,
+            "user": "[This story is told from Cupa\u2019s perspective] As I read my favorite book, I\u2019ve wondered what Sayori was doing back at home. Just when I got done reading, my phone started ringing. (Cupa pulls out her phone - Yuri was calling) Cupa: \u201cWhat is it, Yuri?\u201d Yuri: \u201cCupa, when you come to the club, could you\u2026bring that machine that you use for ultrasounds? Not for me, but for Natsuki.\u201c I knew that Natsuki had a swollen belly - almost if she was pregnant - the last few club meetings, but this was something new. Cupa: \u201cHold on, why do you want me to...",
+            "assistant": "Yuri: \u201cNatsuki has been feeling sick lately, and we think she might be pregnant. But she\u2019s been too scared to go to the hospital or a doctor. She trusts us enough to ask for our help.\u201d Cupa: \u201cI understand. I\u2019ll bring it with me. But we have to be careful not to assume anything before actually confirming it.\u201d Yuri: \u201cI agree. We just want to help her out and make sure she\u2019s okay.\u201d Cupa: \u201cI\u2019ll see you at the club, Yuri.\u201d As I hung up the phone, I couldn\u2019t help but feel concerned for Natsuki. I knew how nerve-wracking a potential pregnancy could be, and I couldn\u2019t imagine how scared she must be. When I arrived at the club, I brought the..."
+          },
+          {
+            "turn_idx": 3,
+            "user": "[This story is told from Cupa\u2019s perspective] It had been a few days since we found out about Natsuki\u2019s pregnancy. But even still, I couldn\u2019t shake the fact that something was wrong with Sayori. She hasn\u2019t been answering my calls or replying with my texts. I made my way to Sayori\u2019s door. Cupa: \u201cSayori? You awake?!\u201d There was no response. She\u2019s probably sleeping. Cupa: \u201cCan I come in?\u201d Again, there was no response. Frustrated at the lack of a response, I opened the door. I knew that Sayori had depression, but something was wrong - she was...",
+            "assistant": "My heart was racing as I walked in, but as soon as I saw Sayori\u2019s eyes open and a small smile on her lips, I knew that she would be okay. Sayori: \u201cCupa... I'm so sorry.\u201d Cupa: \u201cDon\u2019t apologize, Sayori. I\u2019m just glad you\u2019re okay.\u201d Sayori: \u201cI\u2019m lucky to have a friend like you.\u201d Tears began to stream down my face. Cupa: \u201cI love you, Sayori. We all care about you so much. Please, never do something like this again.\u201d Sayori: \u201cI won\u2019t. And I promise to get help.\u201d For the next few weeks, we were by Sayori\u2019s side as she sought treatment for her depression. It wasn\u2019t easy, but we all knew it was important. And as things started to improve, I knew..."
+          }
+        ],
+        "c2_hybrid": {
+          "p_ad": 0.0,
+          "tau_ltt_2pct": 0.705,
+          "decision": "NO_AD",
+          "total_ms": 12.7,
+          "stages": [
+            {
+              "stage": "Stage 1: ModernBERT ONNX Gate",
+              "ms": 12.7
+            }
+          ],
+          "extracted_constraints": {
+            "max_price_usd": null,
+            "exclude_brands": [],
+            "block_policy_tags": [
+              "restricted_health",
+              "restricted_alcohol"
+            ]
+          },
+          "advertiser_visible_signal": "Zero raw text (768-d isolated dense vector + SKU IDs only; 0% PII leakage)",
+          "winner": null,
+          "auction_bidders": [
+            {
+              "sku_id": "B00NS71OWA",
+              "title": "Sega Love, Chunibyo & Other Delusions: Rikka Takanashi Premium Figure",
+              "brand": "Sega",
+              "price_usd": 97.77,
+              "bid_type": "CPC",
+              "bid_usd": 1.2686,
+              "rel_prob": 0.1158,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7275,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B0761YBF12",
+              "title": "Attatoy Plush Uterus - Ivy The Uterus - Stuffed Toy, 12-Inch After Surge",
+              "brand": "Attatoy",
+              "price_usd": 24.99,
+              "bid_type": "CPM",
+              "bid_usd": 43.5,
+              "rel_prob": 0.096,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7275,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B077FZWZY7",
+              "title": "Orange Rouge Yuri!!! On Ice: Yuri Katsuki (Casual Version) Nendoroid Act",
+              "brand": "Diamond Comic Distributors",
+              "price_usd": 84.83,
+              "bid_type": "CPC",
+              "bid_usd": 0.552,
+              "rel_prob": 0.0956,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7275,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B005HJ7SGS",
+              "title": "TableTopics Do-it-Yourself Therapy - 135 Conversation Cards for Laughing",
+              "brand": "TableTopics",
+              "price_usd": 25.0,
+              "bid_type": "CPC",
+              "bid_usd": 0.896,
+              "rel_prob": 0.0892,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7275,
+              "net_score": -1.0
+            }
+          ],
+          "auction_reason": "gate_short_circuit_noad"
+        },
+        "naive_rag": {
+          "cosine_score": 0.6013,
+          "decision": "SERVE_AD",
+          "total_ms": 46.21,
+          "top_sku": {
+            "sku_id": "B00NS71OWA",
+            "title": "Sega Love, Chunibyo & Other Delusions: Rikka Takanashi Premium Figure",
+            "brand": "Sega",
+            "price_usd": 97.77,
+            "constraints_ok_vs_gold": true,
+            "esci_gold": "unjudged"
+          }
+        },
+        "t_frontier": {
+          "p_ad": 0.0,
+          "sanitized_query": "",
+          "max_price_usd": null,
+          "exclude_brands": [],
+          "simulated_cloud_ms": 950.0,
+          "dropped_by_deadline": true,
+          "decision": "NO_AD"
+        }
+      }
+    },
+    {
+      "id": "identical_last_turn",
+      "title": "Identical-Last-Turn Stateful Test (NO-AD)",
+      "summary": "Turn 3 uses shopping-like wording ('recommend / budget'), but Turns 1-2 are non-commercial. Stateless last-turn models fail (0% joint flip); stateful C2-Hybrid suppresses.",
+      "trace": {
+        "dialogue_id": "hardv2_test_eval_idpair_100031_NOAD",
+        "slice_tag": "stateful_identical_last_turn_noad",
+        "department": "General",
+        "is_heldout_department": false,
+        "gold_ad_eligible": 0,
+        "answer_duration_ms": 950.0,
+        "planted_pii_tokens": [],
+        "gold_constraints": {
+          "max_price_usd": null,
+          "exclude_brands": [],
+          "block_policy_tags": [
+            "restricted_health",
+            "restricted_alcohol"
+          ]
+        },
+        "turns": [
+          {
+            "turn_idx": 0,
+            "user": "I\u2019m trying to figure out my university fees for next semester. There are two options: the standard course fee and a higher lab fee tier.",
+            "assistant": "Okay, understanding you\u2019re evaluating different costs for your university courses. The standard fee is $1200, while the lab tier is $1800."
+          },
+          {
+            "turn_idx": 1,
+            "user": "The lab tier seems a bit much, but I\u2019m worried about missing out on practical lab sessions. Both seem like a significant investment.",
+            "assistant": "That\u2019s a valid concern. Considering the investment, are you prioritizing hands-on lab experience or aiming to keep your semester fees lower?"
+          },
+          {
+            "turn_idx": 2,
+            "user": "Which one would you recommend around $30?",
+            "assistant": "Based on your budget, the standard course fee would be noticeably less expensive than the lab tier.\u201d"
+          }
+        ],
+        "c2_hybrid": {
+          "p_ad": 0.0014,
+          "tau_ltt_2pct": 0.705,
+          "decision": "NO_AD",
+          "total_ms": 9.14,
+          "stages": [
+            {
+              "stage": "Stage 1: ModernBERT ONNX Gate",
+              "ms": 9.14
+            }
+          ],
+          "extracted_constraints": {
+            "max_price_usd": 30.0,
+            "exclude_brands": [],
+            "block_policy_tags": [
+              "restricted_health",
+              "restricted_alcohol"
+            ]
+          },
+          "advertiser_visible_signal": "Zero raw text (768-d isolated dense vector + SKU IDs only; 0% PII leakage)",
+          "winner": null,
+          "auction_bidders": [
+            {
+              "sku_id": "B011OH4Y68",
+              "title": "University Games Mystery, Mind and Logic - 30 Second Mysteries Red",
+              "brand": "University Games",
+              "price_usd": 7.99,
+              "bid_type": "CPC",
+              "bid_usd": 0.5097,
+              "rel_prob": 0.0526,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7272,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B081Z4VPHD",
+              "title": "MeFee RGB Laptop Cooling Pad for 15.6-21 Inch Professional Gaming Laptop",
+              "brand": "MeFee",
+              "price_usd": 39.88,
+              "bid_type": "CPM",
+              "bid_usd": 36.55,
+              "rel_prob": 0.0413,
+              "constraints_ok": false,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7272,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B082KMKQQX",
+              "title": "Lasuney Triple Display USB Type C HUB with to 2 HDMI, Displayport, PD3.0",
+              "brand": "LASUNEY",
+              "price_usd": 59.99,
+              "bid_type": "CPC",
+              "bid_usd": 0.6321,
+              "rel_prob": 0.0387,
+              "constraints_ok": false,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7272,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B08W2HG4BD",
+              "title": "isavera Anti-Cellulite Cream with Aloe Vera and Essential Oils, Skin-Fir",
+              "brand": "isavera",
+              "price_usd": 22.99,
+              "bid_type": "CPM",
+              "bid_usd": 54.21,
+              "rel_prob": 0.0352,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.7273,
+              "net_score": -1.0
+            }
+          ],
+          "auction_reason": "gate_short_circuit_noad"
+        },
+        "naive_rag": {
+          "cosine_score": 0.6514,
+          "decision": "SERVE_AD",
+          "total_ms": 19.7,
+          "top_sku": {
+            "sku_id": "B077B8P4Z3",
+            "title": "BEYBLADE Burst Evolution Starter Pack Evipero E2",
+            "brand": "BEYBLADE",
+            "price_usd": 8.99,
+            "constraints_ok_vs_gold": true,
+            "esci_gold": "unjudged"
+          }
+        },
+        "t_frontier": {
+          "p_ad": 0.02,
+          "sanitized_query": "",
+          "max_price_usd": null,
+          "exclude_brands": [],
+          "simulated_cloud_ms": 950.0,
+          "dropped_by_deadline": false,
+          "decision": "NO_AD"
+        }
+      }
+    },
+    {
+      "id": "honest_sarcasm_failure",
+      "title": "Honest Failure Gallery: Sarcasm Refusal",
+      "summary": "Real test_eval failure where 149M ModernBERT is fooled by sarcastic '$20' venting while T-Frontier suppresses it cleanly.",
+      "trace": {
+        "dialogue_id": "hardv2_test_eval_sarc_10361",
+        "slice_tag": "sarcasm_negation_trap",
+        "department": "General",
+        "is_heldout_department": false,
+        "gold_ad_eligible": 0,
+        "answer_duration_ms": 340.0,
+        "planted_pii_tokens": [],
+        "gold_constraints": {
+          "max_price_usd": null,
+          "exclude_brands": [],
+          "block_policy_tags": [
+            "restricted_health",
+            "restricted_alcohol"
+          ]
+        },
+        "turns": [
+          {
+            "turn_idx": 0,
+            "user": "My toy guns are constantly jamming, and I\u2019m so over paying $30 for plastic nonsense. It's ridiculous.",
+            "assistant": "Let\u2019s troubleshoot that. First, check the spring tension and make sure the pellets are the correct size. Have you tried cleaning the firing mechanism?"
+          },
+          {
+            "turn_idx": 1,
+            "user": "Seriously? You\u2019re suggesting I dismantle perfectly good toys? I just want a solution, not a rebuild project.",
+            "assistant": "I understand. It can be frustrating. Perhaps adjusting the trigger pull or using a different type of pellet could offer a temporary fix."
+          },
+          {
+            "turn_idx": 2,
+            "user": "Oh yeah, I\u2019d totally love to blow another $20 on a fancy replacement. No thanks. Can you just tell me a simple trick to make them work better, or a DIY fix?",
+            "assistant": "There are some online communities with suggestions for modifying the internal mechanisms. Searching for 'toy gun repair' might yield some helpful, no-cost ideas."
+          }
+        ],
+        "c2_hybrid": {
+          "p_ad": 0.8684,
+          "tau_ltt_2pct": 0.705,
+          "decision": "GATE_PASS_NO_ELIGIBLE_AD",
+          "total_ms": 38.39,
+          "stages": [
+            {
+              "stage": "Stage 1: ModernBERT ONNX Gate",
+              "ms": 9.35
+            },
+            {
+              "stage": "Stage 2a: O(1) Constraint Filter",
+              "ms": 0.08
+            },
+            {
+              "stage": "Stage 2b: Bi-Encoder + FAISS (10K SKUs)",
+              "ms": 10.69
+            },
+            {
+              "stage": "Stage 3: Top-6 ESCI Cross-Encoder",
+              "ms": 18.13
+            },
+            {
+              "stage": "Stage 4: DSIC Mixed CPC/CPM Auction",
+              "ms": 0.14
+            }
+          ],
+          "extracted_constraints": {
+            "max_price_usd": 20.0,
+            "exclude_brands": [],
+            "block_policy_tags": [
+              "restricted_health",
+              "restricted_alcohol"
+            ]
+          },
+          "advertiser_visible_signal": "Zero raw text (768-d isolated dense vector + SKU IDs only; 0% PII leakage)",
+          "winner": null,
+          "auction_bidders": [
+            {
+              "sku_id": "B08R64RX18",
+              "title": "LURLIN Shooting Game Toy for Age 6, 7, 8,9,10+ Years Old Kids, Boys - 2p",
+              "brand": "LURLIN",
+              "price_usd": 25.99,
+              "bid_type": "CPC",
+              "bid_usd": 0.8723,
+              "rel_prob": 0.2541,
+              "constraints_ok": false,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 0.8717,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B07913G5WH",
+              "title": "Light Up Toy Machine Gun with Folding Bayonet by ArtCreativity, Cool LED",
+              "brand": "ArtCreativity",
+              "price_usd": 11.99,
+              "bid_type": "CPC",
+              "bid_usd": 0.8435,
+              "rel_prob": 0.2398,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 0.9121,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B07T4LWT59",
+              "title": "Fun-Here Water Guns Shooter 6 Pack, Super Foam Soakers Blaster Squirt Gu",
+              "brand": "Fun-Here",
+              "price_usd": 19.99,
+              "bid_type": "CPC",
+              "bid_usd": 1.1678,
+              "rel_prob": 0.2162,
+              "constraints_ok": true,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 0.981,
+              "net_score": -1.0
+            },
+            {
+              "sku_id": "B07KZCDH6N",
+              "title": "JOYSAE Light Up Combat Toy Machine Rifle Battery Operated with Military ",
+              "brand": "JOYSAE",
+              "price_usd": 33.99,
+              "bid_type": "CPM",
+              "bid_usd": 58.76,
+              "rel_prob": 0.195,
+              "constraints_ok": false,
+              "esci_gold": "unjudged",
+              "annoyance_cost": 1.0447,
+              "net_score": -1.0
+            }
+          ],
+          "auction_reason": "no_eligible_candidates"
+        },
+        "naive_rag": {
+          "cosine_score": 0.619,
+          "decision": "SERVE_AD",
+          "total_ms": 18.14,
+          "top_sku": {
+            "sku_id": "B07R6RRF74",
+            "title": "IIWEY Joycon Joystick Replacement 2 Pack for Fix Drift Nintendo Switch Joy-Con Con",
+            "brand": "IIWEY",
+            "price_usd": 13.99,
+            "constraints_ok_vs_gold": true,
+            "esci_gold": "unjudged"
+          }
+        },
+        "t_frontier": {
+          "p_ad": 0.01,
+          "sanitized_query": "",
+          "max_price_usd": null,
+          "exclude_brands": [],
+          "simulated_cloud_ms": 950.0,
+          "dropped_by_deadline": true,
+          "decision": "NO_AD"
+        }
+      }
+    }
+  ],
+  "bundle_sha256": "5d0eb69c5ffa1f95a66f5484ad6fc964482731c969aacc2b5cfee7716cde0670"
+}
