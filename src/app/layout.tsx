@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://saipaladugu.com"),
-  title: "Sai Paladugu | Machine Learning Engineer",
+  title: "Sai Paladugu",
   description:
-    "Machine Learning Engineer II at Shopify building Campaign Autopilot: cross-channel budget allocation, real-time ad auctions, and online bandits. Previously Valence Labs (Mila) and Recursion × NVIDIA.",
+    "Machine Learning Engineer II at Shopify working on Campaign Autopilot: cross-channel budget allocation, real-time ad auctions, and online bandits. Previously Valence Labs (Mila) and Recursion x NVIDIA.",
   openGraph: {
-    title: "Sai Paladugu | Machine Learning Engineer",
+    title: "Sai Paladugu",
     description:
-      "Machine Learning Engineer II at Shopify building Campaign Autopilot: cross-channel budget allocation, real-time ad auctions, and online bandits. Previously Valence Labs (Mila) and Recursion × NVIDIA.",
+      "Machine Learning Engineer II at Shopify working on Campaign Autopilot: cross-channel budget allocation, real-time ad auctions, and online bandits.",
     url: "/",
     siteName: "Sai Paladugu",
     type: "website",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#050507",
+  themeColor: "#ffffff",
 };
 
 export default function RootLayout({
@@ -42,7 +42,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} bg-white text-neutral-900 antialiased`}
       >
         {children}
       </body>

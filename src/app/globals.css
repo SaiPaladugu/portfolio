@@ -1,40 +1,31 @@
 @import "tailwindcss";
 
 :root {
-  --background: #050507;
-  --foreground: #ededed;
-  --sheen: #f4dfb8;
-  --accent: #6ed6c9;
+  --background: #ffffff;
+  --foreground: #171717;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-sheen: var(--sheen);
-  --color-accent: var(--accent);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
 html {
-  color-scheme: dark;
-  /* Keep anchored sections clear of the fixed navbar */
-  scroll-padding-top: 4.5rem;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
-  }
+  color-scheme: light;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background: rgba(244, 223, 184, 0.25);
-  color: #ffffff;
+  background: #e5e5e5;
+  color: #171717;
 }
