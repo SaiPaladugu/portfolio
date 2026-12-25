@@ -16,8 +16,8 @@ const experience = [
     period: "May 2026 - Present",
     location: "Toronto",
     points: [
-      "Own Campaign Autopilot's cross-channel ML budget allocation model across Meta, Shop, and Microsoft ($1M+/month incremental merchant GMV).",
-      "ML DRI launching Microsoft Advertising into Campaign Autopilot (bidding, pacing, and cross-channel optimization); building in-house Shop Campaigns ROAS models driving millions in annualized incremental GMV.",
+      "ML DRI for new ad-channel launches on Campaign Autopilot across Microsoft, Snapchat, and X (bidding, pacing, and cross-channel optimization).",
+      "Own the budget allocation and recommendation model driving $1M+/month ($12M+ annualized) in incremental merchant GMV; shipped Shop Campaigns bidding experiments lifting merchant ad spend and ROAS.",
     ],
   },
   {
@@ -26,8 +26,8 @@ const experience = [
     period: "Jan 2026 - Apr 2026",
     location: "Toronto",
     points: [
-      "Built a real-time ad auction conversion-value prediction pipeline (XGBoost, dbt, Airflow) projected at $5M annualized incremental revenue.",
-      "Shipped an online Thompson Sampling Multi-Armed Bandit framework for ad creative selection (+25% aggregate CTR).",
+      "Built the expected-value prediction model for real-time ad bidding, improving calibration and ranking metrics to drive higher incremental merchant revenue.",
+      "Authored a custom Rust inference package optimizing XGBoost tree evaluation for ultra-low-latency real-time ad bidding.",
     ],
   },
   {
@@ -116,9 +116,9 @@ export default function Home() {
         </h1>
         <p className="mt-3 text-neutral-700">
           Machine learning engineer at Shopify working on Campaign Autopilot:
-          cross-channel budget allocation, real-time ad auctions, and online
-          bandits. Previously ML research at Valence Labs (Mila) and Recursion x
-          NVIDIA.
+          cross-channel ad bidding, budget allocation, and low-latency Rust ML
+          inference. Previously ML research at Valence Labs (Mila) and Recursion
+          x NVIDIA.
         </p>
         <nav
           aria-label="Primary links"
