@@ -36,7 +36,7 @@ const experience = [
     period: "Sep 2025 - Dec 2025",
     location: "Montreal",
     points: [
-      "Uncertainty-guided active learning pipelines for sparse-data regimes (-$40K data acquisition cost) and generative 3D GNNs satisfying 94% of structural constraints.",
+      "Developed virtual cell foundation models predicting high-dimensional cellular state transitions under genetic and chemical perturbations, with PyTorch training and OOD evaluation pipelines.",
     ],
   },
   {
@@ -45,7 +45,7 @@ const experience = [
     period: "May 2025 - Aug 2025",
     location: "Toronto",
     points: [
-      "Trained multi-modal foundation models (vision + tabular) and applied post-training quantization to transformer layers for 4x inference throughput; domain adaptation improved OOD accuracy by 12%.",
+      "Engineered batch-effect correction and domain-adaptation models separating biological signal from experimental covariate shift across large-scale cellular assay datasets.",
     ],
   },
   {
@@ -54,7 +54,7 @@ const experience = [
     period: "May 2024 - Apr 2025",
     location: "Ottawa",
     points: [
-      "Built an MCP training-data retrieval microservice (-60% prep latency) and Kubernetes pipelines validating and registering 100+ Hugging Face LLMs into MLflow.",
+      "Built Nokia's internal LLM evaluation framework (blind order-randomized pairwise, rubric-criteria, and reasoning judges) benchmarking GPT-4, Claude, and Llama 3.3 70B via an internal LLM Gateway.",
     ],
   },
   {
@@ -63,7 +63,7 @@ const experience = [
     period: "May 2023 - Dec 2023",
     location: "Ottawa",
     points: [
-      "Built an internal LLM + ChromaDB natural-language-to-Elasticsearch API adopted by 10+ teams and Airflow ETL pipelines moving 5TB+ into Snowflake.",
+      "Engineered an MCP and Elasticsearch retrieval layer over internal engineering telemetry and built plugin/workflow tooling for Cisco's Lab as a Service (LaaS) topology orchestrator (+25% page load speed).",
     ],
   },
 ];
