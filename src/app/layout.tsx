@@ -16,11 +16,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://saipaladugu.com"),
   title: "Sai Paladugu",
   description:
-    "Machine Learning Engineer II at Shopify working on Campaign Autopilot: cross-channel ad bidding, budget allocation, and low-latency Rust ML inference. Previously Valence Labs (Mila) and Recursion x NVIDIA.",
+    "Machine Learning Engineer II at Shopify working on Campaign Autopilot: cross-channel ad bidding, budget recommendation, and low-latency Rust ML inference. Previously Valence Labs (Mila) and Recursion x NVIDIA.",
   openGraph: {
     title: "Sai Paladugu",
     description:
-      "Machine Learning Engineer II at Shopify working on Campaign Autopilot: cross-channel ad bidding, budget allocation, and low-latency Rust ML inference.",
+      "Machine Learning Engineer II at Shopify working on Campaign Autopilot: cross-channel ad bidding, budget recommendation, and low-latency Rust ML inference.",
     url: "/",
     siteName: "Sai Paladugu",
     type: "website",

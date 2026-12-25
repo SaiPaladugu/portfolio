@@ -17,7 +17,7 @@ const experience = [
     location: "Toronto",
     points: [
       "ML DRI for new ad-channel launches on Campaign Autopilot across Microsoft, Snapchat, and X (bidding, pacing, and cross-channel optimization).",
-      "Own the budget allocation and recommendation model driving $1M+/month ($12M+ annualized) in incremental merchant GMV; shipped Shop Campaigns bidding experiments lifting merchant ad spend and ROAS.",
+      "Own the budget recommendation model driving $1M+/month ($12M+ annualized) in incremental merchant GMV; shipped Shop Campaigns bidding experiments lifting merchant ad spend by 8%.",
     ],
   },
   {
@@ -116,9 +116,9 @@ export default function Home() {
         </h1>
         <p className="mt-3 text-neutral-700">
           Machine learning engineer at Shopify working on Campaign Autopilot:
-          cross-channel ad bidding, budget allocation, and low-latency Rust ML
-          inference. Previously ML research at Valence Labs (Mila) and Recursion
-          x NVIDIA.
+          cross-channel ad bidding, budget recommendation, and low-latency Rust
+          ML inference. Previously ML research at Valence Labs (Mila) and
+          Recursion x NVIDIA.
         </p>
         <nav
           aria-label="Primary links"
