@@ -179,6 +179,22 @@ export default function ConvAdBenchEssay() {
             >
               Full REPORT.md
             </a>
+            <a
+              href="https://huggingface.co/datasets/paladugu/ConvAdBench"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-neutral-300 underline-offset-4 transition-colors hover:text-neutral-950 hover:decoration-neutral-900"
+            >
+              HF Dataset
+            </a>
+            <a
+              href="https://huggingface.co/paladugu/convad-sidecar-weights"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-neutral-300 underline-offset-4 transition-colors hover:text-neutral-950 hover:decoration-neutral-900"
+            >
+              HF Weights
+            </a>
           </div>
         </header>
 
@@ -539,6 +555,25 @@ export default function ConvAdBenchEssay() {
                 className="font-medium text-neutral-900 underline decoration-neutral-300 underline-offset-4 transition-colors hover:decoration-neutral-900"
               >
                 SaiPaladugu/convad-bench
+              </a>
+              . The Parquet splits and 10K-SKU catalog are hosted on HuggingFace
+              at{" "}
+              <a
+                href="https://huggingface.co/datasets/paladugu/ConvAdBench"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-neutral-900 underline decoration-neutral-300 underline-offset-4 transition-colors hover:decoration-neutral-900"
+              >
+                paladugu/ConvAdBench
+              </a>{" "}
+              and the distilled ONNX FP16 / GGUF weights at{" "}
+              <a
+                href="https://huggingface.co/paladugu/convad-sidecar-weights"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-neutral-900 underline decoration-neutral-300 underline-offset-4 transition-colors hover:decoration-neutral-900"
+              >
+                paladugu/convad-sidecar-weights
               </a>
               .
             </p>

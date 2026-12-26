@@ -86,8 +86,13 @@ const projects = [
         internal: false,
       },
       {
-        label: "HuggingFace",
+        label: "HF Dataset",
         href: "https://huggingface.co/datasets/paladugu/ConvAdBench",
+        internal: false,
+      },
+      {
+        label: "HF Weights",
+        href: "https://huggingface.co/paladugu/convad-sidecar-weights",
         internal: false,
       },
     ],
@@ -141,6 +146,14 @@ export default function Home() {
             className="underline decoration-neutral-300 underline-offset-4 transition-colors hover:text-neutral-950 hover:decoration-neutral-900"
           >
             GitHub
+          </a>
+          <a
+            href="https://huggingface.co/paladugu"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline decoration-neutral-300 underline-offset-4 transition-colors hover:text-neutral-950 hover:decoration-neutral-900"
+          >
+            HuggingFace
           </a>
           <a
             href="https://linkedin.com/in/saipaladugu"
