@@ -231,6 +231,22 @@ export default function ConvAdBenchPage() {
               <span className="text-[#6ed6c9]">CLEAN-ROOM APACHE-2.0</span>
               <span>TEST LOCK SHA-256: {bundle.dataset_splits_sha256.slice(0, 12)}</span>
               <a
+                href="https://huggingface.co/datasets/paladugu/ConvAdBench"
+                target="_blank"
+                rel="noreferrer"
+                className="text-[#6ed6c9] hover:underline"
+              >
+                HF Dataset &rarr;
+              </a>
+              <a
+                href="https://huggingface.co/paladugu/convad-sidecar-weights"
+                target="_blank"
+                rel="noreferrer"
+                className="text-[#6ed6c9] hover:underline"
+              >
+                HF Weights &rarr;
+              </a>
+              <a
                 href="https://github.com/SaiPaladugu/convad-bench"
                 target="_blank"
                 rel="noreferrer"

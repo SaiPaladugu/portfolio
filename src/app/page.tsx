@@ -85,6 +85,11 @@ const projects = [
         href: "https://github.com/SaiPaladugu/convad-bench",
         internal: false,
       },
+      {
+        label: "HuggingFace",
+        href: "https://huggingface.co/datasets/paladugu/ConvAdBench",
+        internal: false,
+      },
     ],
     description:
       "Clean-room conversational advertising benchmark (3,216 multi-turn dialogues, 10,000 real-price Amazon ESCI SKUs, real WildChat-1M threads) and sub-50 ms ONNX/GGUF async ad sidecar (10.2 ms NO-AD p50, 48.7 ms AD p99 on RTX 3070 Ti) with finite-sample conformal risk control and a spam-proof DSIC mixed CPC/CPM auction.",
